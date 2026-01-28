@@ -267,6 +267,78 @@ pip install -r requirements.txt
 
 ---
 
+## 🔧 Настройка Git и GitHub
+
+Перед началом работы нужно настроить Git и получить копию проекта.
+
+### 1. Регистрация на GitHub
+
+1. Перейдите на [github.com](https://github.com) и зарегистрируйте аккаунт (если его ещё нет)
+
+### 2. Установка Git
+
+**macOS:**
+```bash
+# Git обычно уже установлен, проверьте версию
+git --version
+
+# Если не установлен, установите через Homebrew
+brew install git
+```
+
+**Windows:**
+- Скачайте Git с [git-scm.com](https://git-scm.com/download/win)
+- Установите с настройками по умолчанию
+```
+
+### 3. Настройка Git
+
+Настройте имя и email (замените на свои данные):
+```bash
+git config --global user.name "Ваше Имя"
+git config --global user.email "your.email@example.com"
+```
+
+### 4. Авторизация в Git
+
+**Через HTTPS (простой способ):**
+- При первом `git push` Git попросит ввести логин и пароль
+- Для GitHub используйте Personal Access Token вместо пароля
+- Создайте токен: GitHub → Settings → Developer settings → Personal access tokens → Generate new token
+```
+
+### 5. Форк репозитория
+
+1. Откройте репозиторий: [https://github.com/chapppington/tg_crypto_bot](https://github.com/chapppington/tg_crypto_bot)
+2. Нажмите кнопку **Fork** (справа вверху)
+3. Выберите свой аккаунт — репозиторий скопируется в ваш профиль
+
+### 6. Клонирование репозитория
+
+Склонируйте свой форк на компьютер:
+```bash
+git clone https://github.com/ВАШ_ЛОГИН/tg_crypto_bot.git
+cd tg_crypto_bot
+```
+
+### 7. Формат коммитов
+
+Используйте префиксы для коммитов:
+- `feat:` — новая функциональность
+- `fix:` — исправление ошибки
+- `refactor:` — рефакторинг кода
+- `chore:` — обновление зависимостей, настройка проекта
+
+**Примеры:**
+```bash
+git commit -m "feat: добавить функцию регистрации пользователя"
+git commit -m "fix: исправить ошибку получения цены из API"
+git commit -m "refactor: упростить код работы с БД"
+git commit -m "chore: обновить requirements.txt"
+```
+
+---
+
 ## 🚀 Запуск проекта
 
 1. Создайте бота через [@BotFather](https://t.me/BotFather) и получите токен
